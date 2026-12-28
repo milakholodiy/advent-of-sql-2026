@@ -1,4 +1,4 @@
--- Day 11: Grounded
+-- Day 11: Grounded 
 -- Challenge: VisuaLeaf Advent of SQL 2026
 -- Difficulty: Easy
 
